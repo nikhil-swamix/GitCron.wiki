@@ -1,0 +1,2 @@
+# Welcome to the GitCron wiki!
+git cron will continuously commit a repository of your choice, so that it can make your github activity look greener. it adds a cronjob in linux in /etc/cron.d . please make sure you set your access token to login github, and git push works without any intervention.
